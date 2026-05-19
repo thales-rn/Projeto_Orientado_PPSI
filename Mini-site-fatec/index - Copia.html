@@ -1,0 +1,340 @@
+<!-- <!DOCTYPE html> = Aviso de versão. Diz ao navegador: "Vou usar a versão mais moderna do HTML (HTML5)". -->
+<!DOCTYPE html>
+<!-- <html lang="pt-br"> = Idioma. Define que o conteúdo principal está em Português do Brasil. Isso ajuda corretores ortográficos e o Google. -->
+    <html lang="pt-br">
+<!-- <head> = Cérebro da página. Aqui ficam as configurações que o usuário não vê diretamente, mas que fazem o site funcionar. -->
+<head>
+
+    
+    <!-- <meta charset="UTF-8"> = Tradutor de acentos. Garante que "ç", "ã", "é" apareçam corretamente sem erros de símbolos estranhos. -->
+    <meta charset="UTF-8">
+    <!-- <title> = Aba do navegador. É o texto que aparece lá em cima, na orelha da aba do Chrome/Edge. -->
+    <title>FATEC Rubens Lara - Faculdade de Tecnologia da Baixada Santista</title>
+
+    <!-- <style> = Território de CSS  -->
+        <!-- Anotação/Comentário em CSS é com /* e */ -->
+    <style> 
+
+    
+    /*------------------------
+        Aqui a Brincadeira começa
+        ----------------------*/
+    /* font-family =  */
+    /* color = adiciona cor ao texto */
+
+        table {font-family:'Segoe UI';}
+        
+
+
+     body {
+
+             
+            font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; font-size:18px;
+            /* background-color:fcfcfc;  */
+            background-image: url(imgs/fundo.png);
+            background-repeat: repeat-y;
+            padding: 0px 20px;
+
+            }
+
+             #wrapper {
+            width: 90%;
+            margin-left: auto;
+            margin-right: auto; 
+            }
+
+            h1 {
+                
+
+                font-size: 28px; 
+                color:#000050;
+                background-color:aliceblue;
+                padding:10px;
+                
+            }
+                
+            h2 {
+
+            font-size: 22px;
+            color:#000050;
+             /* tarefa */
+            border-bottom: 3px solid #000050;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            }
+        
+        
+
+            a {
+            color:#000;
+            font-weight: bold; 
+        }
+
+        p { 
+            line-height: 30px;
+        }
+            a:hover {
+                color:#777
+                        }
+        
+            a:active {
+                color:#777
+            }
+
+            img {
+
+                /* float: right; */
+                /* margin: 40px; */
+                /* margin-left: 30px; */
+                /* margin-top: 10px; */
+                /* margin: 10px 0 0 30px; */
+
+
+                
+                /* border-width: 1px;
+                border-style:double;
+                border-color:#000050; */
+
+               
+
+                border: 3px solid #000050;
+                padding: 1px;
+                float: right; 
+                margin: 5px 0 0 15px;
+            }
+
+            table {
+                text-align: left;
+                font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                font-size: 19px;
+                border-collapse: collapse;
+                width:100%;
+            }
+
+            
+            
+            th, td { 
+
+                
+                border:solid #000050 2px; 
+                padding: 3px;
+                margin: 10px 0 0 30px;
+                font-family: 'Segoe UI';
+                text-align: left;
+                
+            }
+
+            caption{ 
+                font-size: 24px;
+                background-color:#ffffff;
+                font-weight:bold;
+                padding-bottom:30px;
+            }
+
+            th {background-color:#6f6fdb}
+
+
+            /* tarefa - zebra */
+            tbody tr:nth-child(even) {
+            background-color: #6f6fdb;
+            }
+
+        
+
+            tr:hover {
+                background-color: #000050;
+                color:#fff
+
+            }
+            
+            /* Seletores personalizados */
+
+            img.imagem-destaque {
+                float: left;
+                margin: 5px 15px 0 0;
+            }
+
+            #mensagem-alerta { 
+
+            }
+                /* auto; Automaticamente alinha */
+            /* #wrapper {
+                    width: 95%;
+                    margin-left: auto;
+                    margin-right: auto;
+            } */
+    </style>
+
+</head>
+
+<!-- <body> = Corpo da página. Tudo o que aparece visualmente no navegador (textos, imagens, botões) fica aqui dentro. -->
+ <!-- id="topo" = Âncora/Alvo. É como colocar uma bandeira em um lugar. Serve para que um link lá no final da página saiba exatamente para onde "pular" de volta. -->
+<body id="topo">
+
+    <div id="wrapper">
+
+<!-- <h1> até <h6> = Hierarquia de títulos. O h1 é o mais importante (título principal), h2 são os subtítulos. -->
+
+<h1 style="font-weight: normal;">FATEC Baixada Santista Rubens Lara</h1>
+
+<!-- <img> = Imagem. (Tag que não precisa de fechamento </img>). -->
+    <img src="imgs/fatec-rl-01.webp" alt="Hall de entrada da Fatec Rubens Lara" width="300" height="225" loading="lazy">
+
+<!-- <p> = Parágrafo. Define um bloco de texto comum. -->
+    <p>A Faculdade de Tecnologia da Baixada Santista Rubens Lara é um órgão estadual de ensino superior que oferece os cursos de Análise e Desenvolvimento de Sistemas, Ciência de Dados, Gestão Empresarial, Gestão Portuária,<a href="https://fatecrl.edu.br/cursos/gestao-de-recursos-humanos" target="_blank" rel="noopener noreferrer"> Gestão de Recursos Humanos</a>, Logística, <a href="sistemas-para-internet.html">Sistemas para Internet</a>, Processos Gerenciais AMS e Logística AMS.</p>
+
+    <p>Os cursos são concebidos, desenvolvidos e ministrados visando atender segmentos atuais e emergentes do mercado de trabalho. Os currículos são flexíveis, compostos por disciplinas de formação básica, tecnológica e específica, de acordo com a área de atuação do profissional a ser formado.</p>
+
+    <p>Estruturalmente, o ensino se apoia em projetos reais, estudo de casos e em laboratórios específicos, aparelhados para reproduzir as condições do ambiente profissional, permitindo ao futuro tecnólogo participar de forma inovadora nos vários trabalhos de sua área.</p>
+
+    <h2>História</h2>
+
+    <p>
+        <!-- Atributosd não tem ordem -->
+
+        <img src="imgs/fatec-rl-02.webp" alt="Sala de aula composta por cadeiras de apoio de braço" width="300" height="225" loading="lazy" class="imagem-destaque">
+
+    A Faculdade de Tecnologia da Baixada Santista, <i><b>primeira faculdade pública de Santos</b></i>, foi implantada inicialmente com o curso superior de Tecnologia em Processamento de Dados, com duas turmas de 40 alunos, funcionando nos períodos da manhã e da noite.</p>
+<!-- src = Onde a imagem está guardada (caminho das pastas). -->
+ <!-- alt = Texto alternativo (aparece se a imagem quebrar e ajuda cegos a "ouvirem" o que tem na foto). -->
+  <!-- loading="lazy" = Carregamento preguiçoso. A imagem só baixa quando você rola a página até ela, economizando internet. -->
+    <!-- width = Define a largura.-->
+      <!-- height = Definea altura. -->
+    
+
+    <p>Com a construção de um novo prédio, também localizado em seu antigo endereço (Av. Bartolomeu de Gusmão, 110), a instituição passou a oferecer também o curso superior de Tecnologia em Informática com Ênfase em Gestão de Negócios (com 40 vagas semestrais, à tarde) e o curso superior de Tecnologia em Logística com Ênfase em Transportes (com 80 vagas semestrais, sendo 40 à tarde e 40 à noite).</p>
+
+    <p>Ao longo dos anos, novas graduações foram criadas, e algumas das formações já oferecidas tiveram suas matrizes curriculares reestruturadas.</p>
+
+    <p>A partir do segundo semestre de 2019, a Fatec Rubens Lara passou a atender em novo endereço, estando agora localizada no Centro da cidade de Santos.</p>
+
+    <h2>Missão da instituição e suas perspectivas</h2>
+<!-- <em> = (Ênfase): Use quando o sentido da frase muda se você der ênfase àquela palavra. -->
+    <!-- <i> = (Itálico): Use para termos técnicos, palavras em outros idiomas ou nomes de obras, onde o texto é apenas "diferente", mas não necessariamente mais "importante". -->
+    <p><em>Promover a educação pública profissional e tecnológica dentro de referenciais de excelência, visando ao desenvolvimento tecnológico, econômico e social do Estado de São Paulo.</em></p>
+
+    <h2>Cursos</h2>
+
+    
+<!-- Início da Tabela -->
+        <!-- Listas Não Ordenadas (<ul> e <li>)
+            Usa-se para listar os cursos. É o formato ideal quando a ordem dos itens não altera o sentido (como uma lista de compras ou, no caso, os cursos da Fatec).
+        <ul> = (Unordered List) = Define o início e o fim da lista. Por padrão, o navegador coloca aquelas "bolinhas" (bullets) na frente.
+        <li> = (List Item) = Define cada item individual. Regra de ouro: Você nunca deve colocar texto direto dentro da <ul>, ele deve estar sempre dentro de uma <li> -->
+    <ul>
+
+        <li>Análise e Desenvolvimento de Sistemas</li>
+        <li>Ciência de Dados</li>
+        <li>Gestão Empresarial</li>
+        <li>Gestão Portuária</li>
+        <li>Gestão de Recursos Humanos</li>
+        <li>Logística</li>
+        <li>Logística AMS</li>
+        <li>Processos Gerenciais AMS</li>
+        <li>Sistemas para Internet</li>
+    </ul>
+
+    <h2>Vagas disponíveis por curso</h2>
+<!-- <table> = É o container principal. Tudo o que for da tabela precisa estar aqui dentro. -->
+    <table>
+        <!-- <caption> = É o "título" da tabela. Ele fica centralizado logo acima dela. É ótimo para acessibilidade. -->
+        <caption>Distribuição de vagas por curso/turno</caption>
+        <!-- <thead> = (Table Head) = Agrupa o cabeçalho. Serve para dizer: "Isso aqui não é dado, é o título das colunas". -->
+        <thead>
+            <!-- <tr> = (Table Row) = É a linha. Toda vez que você quiser começar uma linha nova (horizontal), você abre uma <tr>. -->
+            <tr>
+                <!-- <th> = (Table Header) = É a célula de título. O texto fica em negrito e centralizado por padrão. Você usa dentro do    . -->
+                <th>Curso</th>
+                <th>Manhã</th>
+                <th>Tarde</th>
+                <th>Noite</th>
+            </tr>
+        </thead>
+        <!-- <tbody> = (Table Body) = Agrupa o conteúdo real, os dados que preenchem a tabela. -->
+        <tbody>
+        
+        <!-- <div> É um Container -->
+            
+            
+
+            <tr>
+                <!-- <td> = (Table Data) = É a célula comum. É onde você coloca os valores (ex: "25", "Ciência de Dados"). Você usa dentro do <tbody>. -->
+                <td>Análise e Desenvolvimento de Sistemas</td>
+                <td>25</td>
+                <td>25</td>
+                <td>—</td>
+            </tr>
+            <tr>
+                <td>Ciência de Dados</td>
+                <td>—</td>
+                <td>—</td>
+                <td>25</td>
+            </tr>
+            <tr>
+                <td>Gestão Empresarial (*)</td>
+                <td>20</td>
+                <td>25</td>
+                <td>—</td>
+            </tr>
+            <tr>
+                <td>Gestão Portuária</td>
+                <td>25</td>
+                <td>20</td>
+                <td>—</td>
+            </tr>
+            <tr>
+                <td>Gestão de Recursos Humanos</td>
+                <td>25</td>
+                <td>—</td>
+                <td>—</td>
+            </tr>
+            <tr>
+                <td>Logística AMS</td>
+                <td>25</td>
+                <td>—</td>
+                <td>—</td>
+            </tr>
+            <tr>
+                <td>Processos Gerenciais AMS</td>
+                <td>25</td>
+                <td>—</td>
+                <td>—</td>
+            </tr>
+            <tr>
+                <td>Sistemas para Internet</td>
+                <td>25</td>
+                <td>—</td>
+                <td>—</td>
+            </tr>
+           
+        </tbody>
+        </div>
+    </table>
+<!-- Fim da Tabela -->
+    <p>(*) O curso de Gestão Empresarial possui também 20 vagas disponíveis na modalidade EAD.<br>
+    Os dados das tabelas acima foram gerados para fins didáticos. Para consultar os números de vagas oficiais, acesse o site <a href="https://vestibularfatec.com.br" target="_blank" rel="noopener noreferrer">vestibularfatec.com.br</a>.</p>
+
+    <h2>Calendário semestral</h2>
+<!-- <a> = Link (Âncora). -->
+    <!-- href = O destino do clique (site ou arquivo). -->
+        <!-- target="_blank" = Comando para abrir o link em uma aba nova. -->
+            <!-- O que o rel faz no seu link? Quando você usa target="_blank" (abrir em nova aba), existe um pequeno risco de segurança e performance. O rel resolve isso. noopener = Impede que a nova página aberta tenha qualquer controle sobre a página de onde você veio. Isso evita que sites maliciosos tentem "sequestrar" a sua aba original. noreferrer = Impede que o site de destino saiba de qual site você veio (esconde o endereço da sua página no rastro de navegação). -->
+    <p><a href="pdfs/calendario-1-2026.pdf" target="_blank" rel="noopener noreferrer">Acesse neste link o calendário semestral da FATEC Rubens Lara</a>.</p>
+<!-- <address> = Informação de contato. Informa aos buscadores que aquele bloco de texto contém endereço, telefone ou e-mail. -->
+    <address>
+        <!-- <strong> = Forte/Negrito. Indica que o texto é de grande importância e, por padrão, o navegador o exibe em negrito. -->
+            <!-- <br> = Quebra de linha. Pula para a linha de baixo sem criar um novo parágrafo. -->
+        <strong>Faculdade de Tecnologia da Baixada Santista Rubens Lara</strong><br>
+        Av. Senador Feijó, 350 - Vila Mathias<br>
+        CEP: 11015-502 - Santos/SP<br>
+        Telefone: (13) 3227-6003<br>
+        <a href="http://www.fatecrl.edu.br" target="_blank" rel="noopener noreferrer">www.fatecrl.edu.br</a>
+    </address>
+<!-- <a href="#topo"> = Link Interno. Como começa com #, ele procura o id="topo" que você criou lá no começo para subir a página. -->
+    <p><a href="#topo">Voltar ao topo</a></p>
+
+</body>
+</html>
+<!-- Pesquisar no Arquivo Atual = Atalho: Ctrl + F -->
+<!-- Pesquisar no Projeto Inteiro (Todos os arquivos) = Atalho: Ctrl + Shift + F-->
+ <!-- Comentário Rápido = Atalho: Ctrl + ; -->

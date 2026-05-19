@@ -1,0 +1,272 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link href="css/main.css" rel="stylesheet">
+    <style> 
+
+    label, legend {font-weight: bold;}
+
+    </style>
+</head>
+<body>
+
+<h1>Contato</h1>
+
+
+    <form method="post" action="http://hub.fatecrl.edu.br/sobrino/recebe-v2.php" autocomplete="off">
+<p>
+
+    <label for="nome"></label>
+<br>
+
+    <input type="text" name="nome" id="nome" size="35" maxlength="50" placeholder="Seu Nome" autofocus value="Thales Oliveira" disabled>
+</p>
+<p>
+    <label for="senha">Senha</label>
+    <br>
+
+    <input type="password" name="senha" id="senha" minlength="8" maxlength="10">
+</p>
+
+<p>
+
+    <label for="mensagem">Mensagem</label>
+    <br>
+<textarea name="mensagem" id="mensagem" rows="5" cols="50"></textarea>
+</p>
+
+
+<p>
+
+    <label for="curso">Qual seu curso?</label>
+    <br>
+    <!-- <select name="curso"> Para receber os dados-->
+        <!-- multiple (usando crtl seleciona várias) -->
+         <!-- size="10" (deixa a tabela de cursos toda exibida) -->
+        <select name="curso" id="curso">
+            <option value="">Selecione...</option>
+            <option value="ADS">Analise e Desenvolvimento de Sistemas</option>
+            <option value="CD">Ciência de Dados</option>
+            <option value="GP">Gestão Portuária</option>
+            <option value="GRH">Gestão de Recursos Humanos</option>
+            <option value="GE">Gestão Empresarial</option>
+            <option value="SI">Sistemas para Internet</option>
+            <option value="PG">Processos Gerenciais</option>
+            <option value="LG">Logística</option>
+            <option value="LG-AMS">Logística AMS</option>
+
+    </select>
+
+</p>
+
+<fieldset>
+    <legend> Você estuda na Fatec? </legend>
+
+    <input type="radio" name="estuda-na-fatec" value="s" id="estuda-sim">
+    <label for="estuda-sim">Sim</label>
+    <input type="radio" name="estuda-na-fatec" value="n" id="estuda-não">
+    <label for="estuda-não">Não</label>
+
+
+</fieldset>
+<!-- Radio button (Escolher apenas uma opção exemplo: Você é aluno da Fatec o Sim o Não) -->
+<!-- checkbox (No caso de mais de uma marcação) -->
+<!-- FieldSet (indica uma pergunta) -->
+
+</p>
+
+<fieldset>
+    <!-- Pra que serve o ling ? -->
+    <legend> Em quais linguagens você programa? </legend>
+
+    <input type="checkbox" name="ling[]" value="HTML5" id="HTML5">
+    <label for="HTML5"> HTML5 </label>
+
+    <input type="checkbox" name="ling[]" value="JavaScript" id="JavaScript">
+    <label for="JavaScript"> JavaScript </label>
+
+    <input type="checkbox" name="ling[]" value="Python" id="Python">
+    <label for="Python"> Python </label>
+
+    <input type="checkbox" name="ling[]" value="C#" id="C#">
+    <label for="C#"> C# </label>
+
+</fieldset>
+
+<!-- EXEMPLO: <label for="nome">Nome</label> -->
+<!-- EXEMPLO: <input type="text" name="nome" id="nome" size="35" maxlength="50" required> -->
+
+<!-- COMEÇO do EXEMPLO:
+ 
+<p>
+    <label for="nota">Nota</label>
+    <br>
+    <input typr="number" name="nota" id="nota" min="0" max="10">
+    <step="0.5">0.5
+</p> 
+
+FIM do EXEMPLO. -->
+
+<p>
+    <label for="number">Número</label>
+    <br>
+    <input type="number" name="numero" value="Número" id="numero" min="0" max="10">
+    <step="0.5">
+
+</p>
+
+<p>
+<label for="range">Satisfação</label>
+<br>
+<input type="range" name="alcance" value="Alcance" id="alcance">
+
+</p>
+
+<p>
+<label for="tel">Telefone</label>
+<br>
+<input type="tel" name="tel" id="tel" size="8" maxlength="11">
+
+</p>
+
+<p>
+<label for="url">URL</label>
+<br>
+<input type="url" name="url" id="url" size="35" maxlength="500">
+</p>
+
+<p>
+<label for="email">E-Mail</label>
+<br>
+<input type="email" name="email" id="email" size="35" maxlength="100">
+
+</p>
+
+<p>
+<label for="search">Pesquise</label>
+<br>
+<input type="search" name="search" id="search"size="35" maxlength="100">
+
+</p>
+
+<p>
+<label for="color">Cor</label>
+<br>
+<input type="color" name="cor" id="cor">
+
+</p>
+
+<p>
+<label for="date">Data</label>
+<br>
+<input type="date" name="data" id="data">
+
+</p>
+
+<p>
+<label for="time">Hora</label>
+<br>
+<input type="time" name="hora" id="hora">
+
+</p>
+
+<p>
+<label for="datetime-local">Data e Hora</label>
+<br>
+<input type="datetime-local" name="datetime-local" id="datetime-local">
+
+</p>
+
+<p>
+<label for="month">Período</label>
+<br>
+<input type="month" name="month" id="month">
+
+</p>
+
+<p>
+<label for="week">Semana</label>
+<br>
+<input type="week" name="week" id="week">
+
+</p>
+
+<p>
+<label for="file">Arquivo</label> 
+<br>
+<input type="file" name="" id="file"
+accept= "image/jpeg">
+
+</p>
+
+<!-- type="hidde" (mostra a origem do formulário sem que apessoa veja no formulário). -->
+ 
+<p>
+<input type="hidden" name="origem-form" value="lp-fatec">
+
+</p>
+
+<!-- pattern="[0-9]{5}-[0-9]{3}" <- Exemplo de CEP (é um padrão, usado para definir como algo deve ser preeenchido) (USE O required para funcionar) -->
+    <!-- regular expression (expressão regular, regEx)() -->
+
+<p>
+<label for="cep">CEP</label> 
+<br>
+<input type="text" name="cep" id="cep"
+placeholder=00000-000 pattern="[0-9]{5}-[0-9]{3}">
+
+</p>
+
+
+
+
+<!-- <input type="submit" value="Enviar" Cria um botão para envio dos dados preenchidos.-->
+ <button type="submit"> Enviar </button>
+
+ 
+</form>
+
+</body>
+</html>
+
+<!-- AJUDA: O atributo required = impede o envio do formulário vazio.
+O elemento <label> = serve apenas para deixar o texto em negrito.
+O atributo for = do <label> deve combinar com o id do campo.
+<textarea> = é usado para textos maiores.
+type="radio" = permite marcar várias opções ao mesmo tempo.
+ -->
+
+ <!-- <form> Inicia o Formulário. -->
+<!-- <form method="post"> Entender o significado -->
+<!-- action= (SIGNIFICA Quem vai Receber a informação)-->
+
+<!-- width and height / Largira e Altura -->
+
+<!-- <label> Indica o que o usuário deve preencher. Label/Etiqueta/Rótulo -->
+<!--  Elemento que facilita o click para acessar a caixa (Recurso de Acessibilidade) -->
+
+<!-- <input type="text"> Aceita número texto hífen e etc...-->
+<!-- <input> Cria a caixa para inserir conteúdo. -->
+<!-- size="35" Tamanho da caixa (OPCIONAL) -->
+<!-- maxlength="35" Máximo de caracters / minlength="x" Mínimo de caracters (OPCIONAL) -->
+<!-- name=nome Como a informação chega ao Programador. (OBRIGATóRIO) -->
+<!-- id="nome" Aplica o recurso de acessibilidade criado acima em label como for="nome" -->
+    <!-- placeholder (a caixinha fica atumatizada (o texto se apaga sozinho)) -->
+
+    <!-- <textarea> "Fala que eu te escuto"-->
+    <!-- rows Linhas / cols Colunas -->
+
+        <!-- required O que muda na prática: formulário só envia se preencher -->
+
+        <!-- Estudar o Get e o Post -->
+
+
+ <!-- <input type="submit" value="Enviar"> -->
+
+ <!-- Sempre que for colocar o recurso de acessibilidade de clicar no nome e ele selecionar a caixa use o for="nome" e o id="nome" -->
+
